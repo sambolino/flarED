@@ -1,0 +1,49 @@
+cff-version: "1.2.0"
+message: "If you use flarED in your research, please cite the article below."
+title: "flarED: Flare Electron Density"
+type: software
+authors:
+  - family-names: "Vujčić"
+    given-names: "Veljko"
+  - family-names: "Srećković"
+    given-names: "Vladimir A."
+repository-code: "https://github.com/sambolino/flarED"
+url: "https://github.com/sambolino/flarED"
+license: MIT
+abstract: >-
+  flarED estimates electron density profiles and time series in the lower
+  terrestrial ionosphere from solar X-ray flux. It interpolates Wait's
+  ionospheric parameters and provides the EasyFit approximation for
+  electron density.
+keywords:
+  - ionosphere
+  - electron density
+  - solar flares
+  - solar X-ray flux
+  - D-region
+
+preferred-citation:
+  type: article
+  title: >-
+    Novel Modelling Approach for Obtaining the Parameters of Low
+    Ionosphere under Extreme Radiation in X-Spectral Range
+  authors:
+    - family-names: "Srećković"
+      given-names: "Vladimir A."
+    - family-names: "Šulić"
+      given-names: "Desanka M."
+    - family-names: "Vujčić"
+      given-names: "Veljko"
+    - family-names: "Mijić"
+      given-names: "Zoran R."
+    - family-names: "Ignjatović"
+      given-names: "Ljubinko M."
+  journal: "Applied Sciences"
+  year: 2021
+  date-published: "2021-12-06"
+  volume: 11
+  issue: 23
+  # Article number, represented in the page field for citation export.
+  start: 11574
+  doi: "10.3390/app112311574"
+  url: "https://doi.org/10.3390/app112311574"
