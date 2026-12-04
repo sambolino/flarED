@@ -72,3 +72,4 @@ Research, 57(4), 1029-1043.
 measured amplitude and phase perturbations of VLF and LF radio signals
 induced by solar flares. Serbian Astronomical Journal, (188), 45-54.
 
+[4] Srećković, V. A., Šulić, D. M., Vujčić, V., Mijić, Z. R., & Ignjatović, L. M. (2021). Novel Modelling Approach for Obtaining the Parameters of Low Ionosphere under Extreme Radiation in X-Spectral Range. *Applied Sciences*, *11*(23), 11574. https://doi.org/10.3390/app112311574
